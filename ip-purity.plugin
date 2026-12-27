@@ -5,4 +5,4 @@
 #!tag=纯净度, IPPure, 节点检测
 
 [Script]
-generic script-path=https://raw.githubusercontent.com/wardrobe012/A/master/ip-purity.js, tag=节点纯净度检测, timeout=30
+generic script-path=https://raw.githubusercontent.com/wardrobe012/A/master/ip-purity.js?v=2, tag=节点纯净度检测, timeout=30
