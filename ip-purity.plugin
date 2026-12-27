@@ -1,0 +1,8 @@
+#!name=节点纯净度检测
+#!desc=检测当前出口 IP 的纯净度（ipure.dev）：分数、住宅/机房、原生/广播、代理/VPN标记。先切到要测的节点，再在插件里点运行；测的是当前出口，若检测域名被分流到其他策略组，结果对应那个出口。需开启脚本。
+#!author=mis & Muse
+#!category=节点检测
+#!tag=纯净度, IPPure, 节点检测
+
+[Script]
+generic script-path=https://raw.githubusercontent.com/wardrobe012/A/master/ip-purity.js, tag=节点纯净度检测, timeout=30
