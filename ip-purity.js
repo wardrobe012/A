@@ -18,9 +18,9 @@ function getJSON(url, cb) {
   });
 }
 
-getJSON("https://api.ipify.org?format=json", function (err, j) {
-  if (err || !j || !j.ip) return fail("查出口 IP 失败：" + (err || "无数据"));
-  const ip = j.ip;
+$httpClient.get({ url: "https://api.ipify.org", timeout: 15000 }, function (err, resp, data) {
+  const ip = String(data || "").trim();
+  if (err || !/^[0-9a-fA-F.:]+$/.test(ip)) return fail("查出口 IP 失败：" + (err || ip || "无数据"));
   getJSON("https://ipure.dev/api/v1/ip/" + encodeURIComponent(ip), function (err2, r) {
     if (err2) return fail("查纯净度失败（" + ip + "）：" + err2);
     const s = (r && r.summary) || {};
