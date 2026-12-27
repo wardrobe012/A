@@ -1,0 +1,11 @@
+#!name=财联社去开屏
+#!desc=拦截财联社 App 开屏广告接口 api3.cls.cn/v1/boot/ad。需开启 MITM、重写、脚本。装后杀掉财联社重开验证；若仍有开屏，可能是广告已缓存，清 App 缓存或重装。
+#!author=mis & Muse
+#!category=去广告
+#!tag=财联社, 去开屏
+
+[Rewrite]
+^https?:\/\/api3\.cls\.cn\/v1\/boot\/ad reject
+
+[MITM]
+hostname = api3.cls.cn
